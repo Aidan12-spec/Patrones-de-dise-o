@@ -17,6 +17,9 @@ clases principales, problemas de diseño y patrones propuestos
 
 ## Patrones propuestos
 **Factory Method** Creación de Pago y Comprobante sin acoplar Venta.
+
 **Facade** Simplificar el cierre de la venta.
+
 **Strategy** Reglas de descuento intercambiables.
+
 **Observer** Respuesta automática al registrar la venta.

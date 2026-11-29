@@ -3,8 +3,11 @@
 ## POS de Comisariato Elsitio C.L.
 
 **Materia:** Modelmiento y Diseño de Software
+
 **Estudiante:** Aidan Damian Flores Guevara
+
 **Docente:** Ing. Patsy Prieto
+
 **Fecha:** 29/11/2026
 
 ## Descripción
